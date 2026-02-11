@@ -2,7 +2,7 @@ const express = require("express");
 const app = express();
 
 app.get("/", (req, res) => {
-  res.send("Hello from Product App!");
+  res.send("Hello from AWS Product App!");
 });
 
 app.get("/products", (req, res) => {
@@ -15,3 +15,4 @@ app.get("/products", (req, res) => {
 app.listen(3000, () => {
   console.log("Server running on port 3000");
 });
+
